@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>مرکز خدمات تخصصی سرور و استورج</title>
+
+  <!-- Bale Mini App SDK: must come before any other script -->
+  <script src="https://tapi.bale.ai/miniapp.js?3"></script>
+
+  <style>
+    /* Self-hosted Persian font, so no external CDN is needed */
+    @font-face {
+      font-family: "Vazirmatn";
+      src: url("Vazirmatn.woff2") format("woff2");
+      font-weight: 100 900;
+      font-display: swap;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Vazirmatn", Tahoma, sans-serif;
+      background: #eef3fb;
+      color: #14213d;
+      line-height: 1.9;
+      padding: 12px 12px calc(20px + env(safe-area-inset-bottom));
+    }
+    main { max-width: 640px; margin: 0 auto; }
+    .hero {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      box-shadow: 0 6px 20px rgba(13, 50, 110, .18);
+    }
+    .services { list-style: none; margin-top: 14px; }
+    .services li {
+      position: relative;
+      background: #fff;
+      border-radius: 12px;
+      padding: 10px 36px 10px 12px;
+      margin-bottom: 8px;
+      font-size: 15px;
+      box-shadow: 0 1px 4px rgba(13, 50, 110, .08);
+    }
+    .services li::before {
+      content: "✓";
+      position: absolute;
+      right: 12px;
+      top: 10px;
+      color: #1259c3;
+      font-weight: 800;
+    }
+    /* keep each English group together when lines wrap */
+    .services bdi { display: inline-block; }
+    .tags {
+      text-align: center;
+      color: #1259c3;
+      font-size: 13px;
+      margin: 14px 0;
+    }
+    .contact {
+      background: #0d326e;
+      color: #fff;
+      text-align: center;
+      border-radius: 12px;
+      padding: 14px;
+      font-weight: 700;
+    }
+    .contact a {
+      color: #fff;
+      display: inline-block;
+      padding: 0 4px;
+      text-underline-offset: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- Image path: replace image.jpg to change the picture -->
+    <img class="hero" src="image.jpg" width="1500" height="844"
+         alt="مرکز خدمات تخصصی سرور و استورج">
+
+    <!-- <bdi dir="ltr"> keeps English names and numbers in the written order -->
+    <ul class="services">
+      <li>نصب و راه اندازي و عيب يابي انواع سرور هاي لينوكس <bdi dir="ltr">(ubuntu, SUSE, RedHat)</bdi></li>
+      <li>نصب و راه اندازي و عيب يابي انواع سرور هاي ويندوز <bdi dir="ltr">(2025, 2022, 2016)</bdi></li>
+      <li>نصب و راه اندازي و عيب يابي انواع سرور هاي VMWare <bdi dir="ltr">(ESX,Vcenter Server, …)</bdi></li>
+      <li>نصب و راه اندازي و عيب يابي انواع سرور هاي <bdi dir="ltr">HPE ,SuperMicro</bdi></li>
+      <li>نصب و راه اندازي و عيب يابي انواع سوييچ و تجهيزات شبكه</li>
+      <li>نصب و راه اندازي و عيب يابي انواع سرور هاي بليد شركت HPE</li>
+      <li>نصب و راه اندازي و عيب يابي انواع استوريجهاي <bdi dir="ltr">HPE , EMC, HITACHI, SDS</bdi></li>
+      <li>نصب و راه اندازي و عيب يابي انواع سيستمهاي بكاپ و نرم افزارهاي مربوطه <bdi dir="ltr">(IBM Spectrum Protect. Veeam Backup)</bdi></li>
+    </ul>
+
+    <p class="tags" dir="ltr">#server, #storage, #ubuntu, #windows-server, #san-storage, #nas-storage, #backup</p>
+
+    <p class="contact">تلفن تماس: <a href="tel:+989121385286" dir="ltr">09121385286</a> مهندس حیدری</p>
+  </main>
+
+  <script>
+    // Guarded so the page also works in a normal browser.
+    var app = window.Bale && window.Bale.WebApp;
+    if (app) {
+      app.ready();
+      app.expand();
+    }
+  </script>
+</body>
+</html>
